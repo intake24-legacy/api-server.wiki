@@ -14,6 +14,15 @@ Make sure that:
 
 * the base protocol (`http` or `https`) is the same as the protocol used by the survey website.
 
+The most basic `nginx` configuration (simply added to the API server's nginx configuration) is as follows:
+
+```
+    location /images/ {
+      alias /var/run/intake24-images/;
+    }
+```
+
+
 **4. In the API server's `application.conf`, add the following section:**
 
 ```
