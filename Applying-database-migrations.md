@@ -28,7 +28,7 @@ The configuration files for `food` and `system` databases should be in two separ
 
 ## Running migration scripts
 
-The most straightforward way of running the migration tools is to use `sbt` from the root of the backend (https://github.com/intake24/api-server) repostory.
+The most straightforward way of running the migration tools is to use `sbt` from the root of the backend ([api-server](https://github.com/intake24/api-server)) repostory.
 
 In order to apply the migration scripts for the **system database**, run:
 
