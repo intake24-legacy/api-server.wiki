@@ -102,7 +102,7 @@ Where `users` is an array of objects corresponding to each user object in the re
 The personal user link should be in this form:
 
 ```
-{base Intake24 survey frontend URL}/surveys/{survey ID}?auth=<url-auth-token>
+{base Intake24 survey frontend URL}/surveys/{survey ID}?auth={url-auth-token}
 ```
 
 ## Exporting survey submissions
